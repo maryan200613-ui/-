@@ -1,0 +1,215 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://maryan200613-ui.github.io/-/manifest.json",
+  "type": "Manifest",
+  "label": {
+    "ru": ["ГАРФ Ф. 5325 Оп. 9 Л. 25-30"]
+  },
+  "summary": {
+    "ru": ["Цифровая копия листов 25-30 архивного дела из Государственного архива Российской Федерации."]
+  },
+  "metadata": [
+    {
+      "label": { "ru": ["Название объекта"] },
+      "value": { "ru": ["Архивный документ: ГА РФ Ф. 5325 Оп. 9 Д. 223 Л. 25-30"] }
+    },
+    {
+      "label": { "ru": ["Архив"] },
+      "value": { "ru": ["Государственный архив Российской Федерации (ГАРФ)"] }
+    },
+    {
+      "label": { "ru": ["Фонд"] },
+      "value": { "ru": ["5325"] }
+    },
+    {
+      "label": { "ru": ["Опись"] },
+      "value": { "ru": ["9"] }
+    },
+    {
+      "label": { "ru": ["Дело"] },
+      "value": { "ru": ["223"] }
+    },
+    {
+      "label": { "ru": ["Листы"] },
+      "value": { "ru": ["25-30"] }
+    },
+    {
+      "label": { "ru": ["Количество страниц"] },
+      "value": { "ru": ["6"] }
+    },
+    {
+      "label": { "ru": ["Технический формат"] },
+      "value": { "ru": ["IIIF Presentation API 3.0, image/jpeg"] }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://maryan200613-ui.github.io/-/canvas/p1",
+      "type": "Canvas",
+      "label": { "ru": ["Лист 25"] },
+      "height": 1414,
+      "width": 1000,
+      "items": [
+        {
+          "id": "https://maryan200613-ui.github.io/-/canvas/p1/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://maryan200613-ui.github.io/-/canvas/p1/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/maryan200613-ui/-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_25.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1414,
+                "width": 1000
+              },
+              "target": "https://maryan200613-ui.github.io/-/canvas/p1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://maryan200613-ui.github.io/-/canvas/p2",
+      "type": "Canvas",
+      "label": { "ru": ["Лист 26"] },
+      "height": 1414,
+      "width": 1000,
+      "items": [
+        {
+          "id": "https://maryan200613-ui.github.io/-/canvas/p2/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://maryan200613-ui.github.io/-/canvas/p2/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/maryan200613-ui/-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_26.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1414,
+                "width": 1000
+              },
+              "target": "https://maryan200613-ui.github.io/-/canvas/p2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://maryan200613-ui.github.io/-/canvas/p3",
+      "type": "Canvas",
+      "label": { "ru": ["Лист 27"] },
+      "height": 1414,
+      "width": 1000,
+      "items": [
+        {
+          "id": "https://maryan200613-ui.github.io/-/canvas/p3/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://maryan200613-ui.github.io/-/canvas/p3/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/maryan200613-ui/-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1414,
+                "width": 1000
+              },
+              "target": "https://maryan200613-ui.github.io/-/canvas/p3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://maryan200613-ui.github.io/-/canvas/p4",
+      "type": "Canvas",
+      "label": { "ru": ["Лист 28"] },
+      "height": 1414,
+      "width": 1000,
+      "items": [
+        {
+          "id": "https://maryan200613-ui.github.io/-/canvas/p4/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://maryan200613-ui.github.io/-/canvas/p4/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/maryan200613-ui/-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_28.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1414,
+                "width": 1000
+              },
+              "target": "https://maryan200613-ui.github.io/-/canvas/p4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://maryan200613-ui.github.io/-/canvas/p5",
+      "type": "Canvas",
+      "label": { "ru": ["Лист 29"] },
+      "height": 1414,
+      "width": 1000,
+      "items": [
+        {
+          "id": "https://maryan200613-ui.github.io/-/canvas/p5/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://maryan200613-ui.github.io/-/canvas/p5/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/maryan200613-ui/-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_29.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1414,
+                "width": 1000
+              },
+              "target": "https://maryan200613-ui.github.io/-/canvas/p5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://maryan200613-ui.github.io/-/canvas/p6",
+      "type": "Canvas",
+      "label": { "ru": ["Лист 30"] },
+      "height": 1414,
+      "width": 1000,
+      "items": [
+        {
+          "id": "https://maryan200613-ui.github.io/-/canvas/p6/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://maryan200613-ui.github.io/-/canvas/p6/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://raw.githubusercontent.com/maryan200613-ui/-/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_223_30_30.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 1414,
+                "width": 1000
+              },
+              "target": "https://maryan200613-ui.github.io/-/canvas/p6"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
